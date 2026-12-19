@@ -1,0 +1,14 @@
+name: step
+version: 0.1.0
+crystal: ">= 1.10.0"
+license: MIT
+
+description: |
+  The `step` macro — a named step inside a method: compact code meant
+  for reading by humans. Breaks big methods into readable named pieces
+  and separates the method itself from the steps inside it. In a module
+  it expands to `private def self`, in a class — to a `private def`
+  (instance level); argument types are inferred from the call sites.
+
+authors:
+  - OrelSokolov
